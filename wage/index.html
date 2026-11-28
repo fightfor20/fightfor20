@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find the minimum wage in your area · Fight for $20</title>
+<meta name="description" content="Federal, state and big-city minimum wages, ranked highest to lowest, with the rates that start January 1, 2027.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Public+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/blog.css">
+<style>
+.lede { max-width: 60ch; color: var(--muted); margin: 0 0 24px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.tabs { display: flex; gap: 0; border-bottom: 2px solid var(--ink); margin-top: 8px; overflow-x: auto; }
+.tabs button { font-family: var(--display); font-weight: 700; font-size: 16px; background: none; border: 0; border-bottom: 4px solid transparent; padding: 10px 16px; margin-bottom: -2px; cursor: pointer; color: var(--muted); white-space: nowrap; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--signal); }
+.tabs button:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
+.panel { padding-top: 20px; }
+.panel h2 { font-size: 22px; margin: 0 0 4px; }
+.filter { display: block; width: 100%; max-width: 360px; padding: 10px 12px; font: inherit; font-size: 16px; border: 2px solid var(--rule); background: var(--card); margin: 4px 0 16px; }
+.filter:focus { border-color: var(--ink); outline: none; }
+.mw { width: 100%; border-collapse: collapse; font-size: 16px; }
+.mw th { font-family: var(--mono); font-size: 12px; font-weight: 400; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); text-align: left; padding: 8px 10px 8px 0; border-bottom: 2px solid var(--ink); }
+.mw td { padding: 10px 10px 10px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.mw .n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mw .now { font-weight: 600; }
+.mw .rk { width: 2.2em; font-family: var(--mono); color: var(--muted); font-size: 14px; }
+.mw .pl a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.mw .pl a:hover { color: var(--blue); border-color: var(--blue); }
+.mw small { display: block; font-size: 13px; color: var(--muted); line-height: 1.4; margin-top: 2px; }
+.mw tr.at20 td { border-bottom: 2px solid var(--signal); }
+.fed { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 16px 0 12px; max-width: 720px; }
+.fed div { background: var(--card); border: 1px solid var(--rule); border-top: 6px solid var(--muted); padding: 16px 18px; }
+.fed b { display: block; font-family: var(--display); font-weight: 900; font-size: 36px; line-height: 1.1; }
+.fed span { font-size: 15px; color: var(--muted); }
+.foot { font-size: 14px; color: var(--muted); margin-top: 20px; max-width: 70ch; }
+.none { display: none; color: var(--muted); padding: 16px 0; }
+@media (max-width: 760px) {
+  .mw .tip { display: none; }
+  .mw { font-size: 15px; }
+  .fed { grid-template-columns: 1fr; }
+  .nav ul { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; gap: 18px; white-space: nowrap; }
+  .mark img { height: 40px; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="/"><img src="/assets/logo/fightfor20-header.svg" alt="Fight for $20" width="254" height="52"></a>
+    <ul>
+      <li><a href="/#now">News</a></li>
+      <li><a href="/wage/" aria-current="page">Your wage</a></li>
+      <li><a href="/#math">The math</a></li>
+      <li><a href="/#business">Business case</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#join">Join</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+    <p class="kicker">Minimum wage</p>
+    <h1>Find the minimum wage in your area</h1>
+    <p class="lede">The highest rate that covers you applies: federal, state or local. Ranked highest to lowest. Checked November 28, 2026.</p>
+
+    <div class="tabs" role="tablist" aria-label="Choose a level">
+      <button role="tab" id="t-fed" aria-controls="p-fed" aria-selected="false" tabindex="-1">Federal</button>
+      <button role="tab" id="t-state" aria-controls="p-state" aria-selected="true">States</button>
+      <button role="tab" id="t-city" aria-controls="p-city" aria-selected="false" tabindex="-1">Cities &amp; counties</button>
+    </div>
+
+    <section class="panel" id="p-fed" role="tabpanel" aria-labelledby="t-fed">
+      <h2>Federal minimum wage</h2>
+      <div class="fed">
+        <div><b>$7.25</b><span>an hour, since July 24, 2009</span></div>
+        <div><b>$2.13</b><span>tipped cash wage, if tips make up the rest</span></div>
+        <div><b>None</b><span>change set for 2027</span></div>
+      </div>
+      <p class="foot">The floor for most workers in every state. A state or city can set a higher rate, and most large cities now do. <a href="https://www.dol.gov/agencies/whd/minimum-wage" target="_blank" rel="noopener">U.S. Department of Labor</a></p>
+    </section>
+
+    <section class="panel" id="p-state" role="tabpanel" aria-labelledby="t-state">
+      <h2>All 50 states and D.C.</h2>
+      <label class="sr" for="f-state">Filter states</label>
+      <input class="filter" id="f-state" type="search" placeholder="Type your state" autocomplete="off">
+      <table class="mw">
+<caption class="sr">State minimum wages, highest to lowest</caption>
+<thead><tr><th class="rk">#</th><th>State</th><th class="n">Now</th><th class="n">Jan. 1, 2027</th><th class="n tip">Tipped</th></tr></thead>
+<tbody>
+<tr data-q="washington, d.c.  dc"><td class="rk">1</td><td class="pl"><a href="https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2026%20Minimum%20Wage%20Increase%20Notice.pdf" target="_blank" rel="noopener">Washington, D.C.</a><small>Rises each July 1.</small></td><td class="n now">$18.40</td><td class="n">&mdash;</td><td class="n tip">$10.30</td></tr>
+<tr data-q="washington  wa"><td class="rk">2</td><td class="pl"><a href="https://www.lni.wa.gov/news-events/article/26-17" target="_blank" rel="noopener">Washington</a></td><td class="n now">$17.13</td><td class="n">$17.73</td><td class="n tip">$17.13</td></tr>
+<tr data-q="connecticut  ct"><td class="rk">3</td><td class="pl"><a href="https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-minimum-wage-will-increase" target="_blank" rel="noopener">Connecticut</a></td><td class="n now">$16.94</td><td class="n">$17.48</td><td class="n tip">$6.38</td></tr>
+<tr data-q="california  ca"><td class="rk">4</td><td class="pl"><a href="https://dir.ca.gov/DIRNews/2026/2026-66.html" target="_blank" rel="noopener">California</a></td><td class="n now">$16.90</td><td class="n">$17.40</td><td class="n tip">$16.90</td></tr>
+<tr data-q="hawaii  hi"><td class="rk">5</td><td class="pl"><a href="https://governor.hawaii.gov/?p=10181" target="_blank" rel="noopener">Hawaii</a><small>Rises to $18.00 on Jan. 1, 2028.</small></td><td class="n now">$16.00</td><td class="n">&mdash;</td><td class="n tip">$14.75</td></tr>
+<tr data-q="new york  ny"><td class="rk">5</td><td class="pl"><a href="https://governor.ny.gov/new-york-state-minimum-wage-2027" target="_blank" rel="noopener">New York</a><small>Upstate. NYC, Long Island and Westchester: $17.00.</small></td><td class="n now">$16.00</td><td class="n">&mdash;</td><td class="n tip">$10.70</td></tr>
+<tr data-q="rhode island  ri"><td class="rk">5</td><td class="pl"><a href="https://governor.ri.gov/press-releases/governor-mckee-signs-legislation-raising-rhode-island-minimum-wage" target="_blank" rel="noopener">Rhode Island</a></td><td class="n now">$16.00</td><td class="n">$17.00</td><td class="n tip">$3.89</td></tr>
+<tr data-q="new jersey  nj"><td class="rk">8</td><td class="pl"><a href="https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml" target="_blank" rel="noopener">New Jersey</a><small>Seasonal and small employers: $15.23 now, $16.25 in 2027.</small></td><td class="n now">$15.92</td><td class="n">$16.48</td><td class="n tip">$6.05</td></tr>
+<tr data-q="oregon  or"><td class="rk">9</td><td class="pl"><a href="https://www.oregon.gov/boli/workers/Pages/minimum-wage.aspx" target="_blank" rel="noopener">Oregon</a><small>Standard rate. Portland metro $16.80; rural counties $14.55.</small></td><td class="n now">$15.55</td><td class="n">&mdash;</td><td class="n tip">$15.55</td></tr>
+<tr data-q="colorado  co"><td class="rk">10</td><td class="pl"><a href="https://coloradosun.com/2026/08/15/colorado-minimum-wage-2027-impact-data/" target="_blank" rel="noopener">Colorado</a></td><td class="n now">$15.16</td><td class="n">$15.71</td><td class="n tip">$12.14</td></tr>
+<tr data-q="arizona  az"><td class="rk">11</td><td class="pl"><a href="https://www.kjzz.org/business/2026-09-11/arizonas-minimum-wage-to-increase-by-50-cents-in-january-the-statewide-rate-will-be-15-65" target="_blank" rel="noopener">Arizona</a></td><td class="n now">$15.15</td><td class="n">$15.65</td><td class="n tip">$12.15</td></tr>
+<tr data-q="maine  me"><td class="rk">12</td><td class="pl"><a href="https://www.maine.gov/labor/docs/2027/posters/English_minimum_wage.pdf" target="_blank" rel="noopener">Maine</a></td><td class="n now">$15.10</td><td class="n">$15.70</td><td class="n tip">$7.55</td></tr>
+<tr data-q="delaware  de"><td class="rk">13</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Delaware</a></td><td class="n now">$15.00</td><td class="n">&mdash;</td><td class="n tip">$2.23</td></tr>
+<tr data-q="florida  fl"><td class="rk">13</td><td class="pl"><a href="https://cbs12.com/news/local/florida-minimum-wage-rises-sep-30-to-15-for-non-tipped-workers-1198-for-tipped" target="_blank" rel="noopener">Florida</a><small>Rose Sept. 30, 2026. Indexed from Sept. 2027.</small></td><td class="n now">$15.00</td><td class="n">&mdash;</td><td class="n tip">$11.98</td></tr>
+<tr data-q="illinois  il"><td class="rk">13</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Illinois</a><small>Employers with 4 or more workers.</small></td><td class="n now">$15.00</td><td class="n">&mdash;</td><td class="n tip">$9.00</td></tr>
+<tr data-q="maryland  md"><td class="rk">13</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Maryland</a></td><td class="n now">$15.00</td><td class="n">&mdash;</td><td class="n tip">$3.63</td></tr>
+<tr data-q="massachusetts  ma"><td class="rk">13</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Massachusetts</a></td><td class="n now">$15.00</td><td class="n">&mdash;</td><td class="n tip">$6.75</td></tr>
+<tr data-q="missouri  mo"><td class="rk">13</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Missouri</a></td><td class="n now">$15.00</td><td class="n">&mdash;</td><td class="n tip">$7.50</td></tr>
+<tr data-q="nebraska  ne"><td class="rk">13</td><td class="pl"><a href="https://www.wowt.com/2026/09/23/nebraska-minimum-wage-will-increase-next-year-by-29-cents-less-than-voters-called/" target="_blank" rel="noopener">Nebraska</a><small>Youth rate $13.50.</small></td><td class="n now">$15.00</td><td class="n">$15.26</td><td class="n tip">$2.13</td></tr>
+<tr data-q="vermont  vt"><td class="rk">20</td><td class="pl"><a href="https://vnews.com/2026/11/10/vermont-minimum-wage-increases/" target="_blank" rel="noopener">Vermont</a></td><td class="n now">$14.42</td><td class="n">$14.91</td><td class="n tip">$7.21</td></tr>
+<tr data-q="alaska  ak"><td class="rk">21</td><td class="pl"><a href="https://www.alaskasnewssource.com/2026/07/02/alaska-minimum-wage-increases-14-an-hour/" target="_blank" rel="noopener">Alaska</a><small>Rises to $15.00 on July 1, 2027.</small></td><td class="n now">$14.00</td><td class="n">&mdash;</td><td class="n tip">$14.00</td></tr>
+<tr data-q="michigan  mi"><td class="rk">22</td><td class="pl"><a href="https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/min-wage" target="_blank" rel="noopener">Michigan</a><small>Tipped rises to $6.30 in 2027.</small></td><td class="n now">$13.73</td><td class="n">$15.00</td><td class="n tip">$5.49</td></tr>
+<tr data-q="virginia  va"><td class="rk">23</td><td class="pl"><a href="https://www.governor.virginia.gov/newsroom/news-releases/2026/april-releases/name-1116004-en.html" target="_blank" rel="noopener">Virginia</a><small>Rises to $15.00 on Jan. 1, 2028.</small></td><td class="n now">$12.77</td><td class="n">$13.75</td><td class="n tip">$2.13</td></tr>
+<tr data-q="nevada  nv"><td class="rk">24</td><td class="pl"><a href="https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20-%202026%20Minimum%20Wage%20Bulletin.pdf" target="_blank" rel="noopener">Nevada</a><small>Can adjust July 1.</small></td><td class="n now">$12.00</td><td class="n">&mdash;</td><td class="n tip">$12.00</td></tr>
+<tr data-q="new mexico  nm"><td class="rk">24</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">New Mexico</a></td><td class="n now">$12.00</td><td class="n">&mdash;</td><td class="n tip">$3.00</td></tr>
+<tr data-q="south dakota  sd"><td class="rk">26</td><td class="pl"><a href="https://dlr.sd.gov/employment_laws/minimum_wage.aspx" target="_blank" rel="noopener">South Dakota</a></td><td class="n now">$11.85</td><td class="n">$12.30</td><td class="n tip">$5.93</td></tr>
+<tr data-q="minnesota  mn"><td class="rk">27</td><td class="pl"><a href="https://dli.mn.gov/news/minimum-wage-rate-adjusted-inflation-jan-1-2027" target="_blank" rel="noopener">Minnesota</a></td><td class="n now">$11.41</td><td class="n">$11.87</td><td class="n tip">$11.41</td></tr>
+<tr data-q="arkansas  ar"><td class="rk">28</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Arkansas</a><small>Employers with 4 or more workers.</small></td><td class="n now">$11.00</td><td class="n">&mdash;</td><td class="n tip">$2.63</td></tr>
+<tr data-q="ohio  oh"><td class="rk">28</td><td class="pl"><a href="https://dam.assets.ohio.gov/image/upload/com.ohio.gov/DICO/WageAndHour/2027_Minumum_Wage_Poster.pdf" target="_blank" rel="noopener">Ohio</a><small>Larger employers. Smaller ones pay $7.25.</small></td><td class="n now">$11.00</td><td class="n">$11.40</td><td class="n tip">$5.50</td></tr>
+<tr data-q="montana  mt"><td class="rk">30</td><td class="pl"><a href="https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage" target="_blank" rel="noopener">Montana</a><small>Some small businesses may pay $4.00.</small></td><td class="n now">$10.85</td><td class="n">$11.20</td><td class="n tip">$10.85</td></tr>
+<tr data-q="west virginia  wv"><td class="rk">31</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">West Virginia</a><small>Employers with 6 or more workers.</small></td><td class="n now">$8.75</td><td class="n">&mdash;</td><td class="n tip">$2.63</td></tr>
+<tr data-q="alabama  al"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Alabama</a><small>No state law. Federal $7.25 applies.</small></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="georgia  ga"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Georgia</a><small>State law says $5.15. Federal $7.25 applies.</small></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="idaho  id"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Idaho</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$3.35</td></tr>
+<tr data-q="indiana  in"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Indiana</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="iowa  ia"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Iowa</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$4.35</td></tr>
+<tr data-q="kansas  ks"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Kansas</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="kentucky  ky"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Kentucky</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="louisiana  la"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Louisiana</a><small>No state law. Federal $7.25 applies.</small></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="mississippi  ms"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Mississippi</a><small>No state law. Federal $7.25 applies.</small></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="new hampshire  nh"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">New Hampshire</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$3.26</td></tr>
+<tr data-q="north carolina  nc"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">North Carolina</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="north dakota  nd"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">North Dakota</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$4.86</td></tr>
+<tr data-q="oklahoma  ok"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Oklahoma</a><small>Federal $7.25 applies to most employers.</small></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="pennsylvania  pa"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Pennsylvania</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.83</td></tr>
+<tr data-q="south carolina  sc"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">South Carolina</a><small>No state law. Federal $7.25 applies.</small></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="tennessee  tn"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Tennessee</a><small>No state law. Federal $7.25 applies.</small></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="texas  tx"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Texas</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="utah  ut"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Utah</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+<tr data-q="wisconsin  wi"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Wisconsin</a></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.33</td></tr>
+<tr data-q="wyoming  wy"><td class="rk">32</td><td class="pl"><a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">Wyoming</a><small>State law says $5.15. Federal $7.25 applies.</small></td><td class="n now">$7.25</td><td class="n">&mdash;</td><td class="n tip">$2.13</td></tr>
+</tbody></table>
+      <p class="none" id="n-state">No match.</p>
+      <p class="foot">Tap a name for its source. "Tipped" is the lowest cash wage before tips where a state allows a tip credit; it shows on wider screens. Some states set other rates by region, employer size or age; the note under the name gives the main one.</p>
+    </section>
+
+    <section class="panel" id="p-city" role="tabpanel" aria-labelledby="t-city">
+      <h2>Cities and counties over 100,000 people</h2>
+      <label class="sr" for="f-city">Filter cities and counties</label>
+      <input class="filter" id="f-city" type="search" placeholder="Type your city, county or state" autocomplete="off">
+      <table class="mw">
+<caption class="sr">City and county minimum wages, highest to lowest</caption>
+<thead><tr><th class="rk">#</th><th>City or county</th><th class="n">Now</th><th class="n">Jan. 1, 2027</th><th class="n tip">Tipped</th></tr></thead>
+<tbody>
+<tr data-q="renton wa "><td class="rk">1</td><td class="pl"><a href="https://lni.wa.gov/workers-rights/wages/minimum-wage/local-minimum-wage-rates" target="_blank" rel="noopener">Renton, WA</a><small>Larger employers. Smaller ones pay the state rate.</small></td><td class="n now">$21.57</td><td class="n">$22.28</td><td class="n tip">$21.57</td></tr>
+<tr data-q="seattle wa "><td class="rk">2</td><td class="pl"><a href="https://content.govdelivery.com/accounts/WASEATTLE/bulletins/42cdd03" target="_blank" rel="noopener">Seattle, WA</a></td><td class="n now">$21.30</td><td class="n">$22.14</td><td class="n tip">$21.30</td></tr>
+<tr data-q="king county (unincorporated) wa "><td class="rk">3</td><td class="pl"><a href="https://executive.kingcounty.gov/2026/01/30/icymi-higher-pay-takes-effect-with-20-82-minimum-wage-in-unincorporated-king-county/" target="_blank" rel="noopener">King County (unincorporated), WA</a><small>Unincorporated areas. Largest employers; smaller pay less.</small></td><td class="n now">$20.82</td><td class="n">$21.57</td><td class="n tip">$20.82</td></tr>
+<tr data-q="everett wa "><td class="rk">4</td><td class="pl"><a href="https://lni.wa.gov/workers-rights/wages/minimum-wage/local-minimum-wage-rates" target="_blank" rel="noopener">Everett, WA</a><small>500+ employees. Rises again July 1, 2027.</small></td><td class="n now">$20.77</td><td class="n">$21.52</td><td class="n tip">$20.77</td></tr>
+<tr data-q="berkeley ca "><td class="rk">5</td><td class="pl"><a href="https://berkeleyca.gov/doing-business/operating-berkeley/workforce-standards-and-enforcement" target="_blank" rel="noopener">Berkeley, CA</a><small>Rises each July 1.</small></td><td class="n now">$19.61</td><td class="n">&mdash;</td><td class="n tip">$19.61</td></tr>
+<tr data-q="san francisco ca "><td class="rk">5</td><td class="pl"><a href="https://www.sf.gov/information/minimum-wage-ordinance" target="_blank" rel="noopener">San Francisco, CA</a><small>Rises each July 1.</small></td><td class="n now">$19.61</td><td class="n">&mdash;</td><td class="n tip">$19.61</td></tr>
+<tr data-q="sunnyvale ca "><td class="rk">7</td><td class="pl"><a href="https://www.sunnyvale.ca.gov/business-and-development/your-business-center/minimum-wage" target="_blank" rel="noopener">Sunnyvale, CA</a><small>2027 rate not yet posted by the city.</small></td><td class="n now">$19.50</td><td class="n">&mdash;</td><td class="n tip">$19.50</td></tr>
+<tr data-q="denver co "><td class="rk">8</td><td class="pl"><a href="https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Denver-Labor/Citywide-Minimum-Wage/Minimum-Wage" target="_blank" rel="noopener">Denver, CO</a><small>2027 rate not yet posted by the city.</small></td><td class="n now">$19.29</td><td class="n">&mdash;</td><td class="n tip">$16.27</td></tr>
+<tr data-q="richmond ca "><td class="rk">9</td><td class="pl"><a href="https://richmondca.gov/2615/Minimum-Wage-Ordinance" target="_blank" rel="noopener">Richmond, CA</a></td><td class="n now">$19.18</td><td class="n">$19.61</td><td class="n tip">$19.18</td></tr>
+<tr data-q="santa clara ca "><td class="rk">10</td><td class="pl"><a href="https://www.santaclaraca.gov/business-development/business-services/minimum-wage-ordinance" target="_blank" rel="noopener">Santa Clara, CA</a><small>2027 rate not yet posted by the city.</small></td><td class="n now">$18.70</td><td class="n">&mdash;</td><td class="n tip">$18.70</td></tr>
+<tr data-q="san mateo ca "><td class="rk">11</td><td class="pl"><a href="https://cityofsanmateo.org/3278" target="_blank" rel="noopener">San Mateo, CA</a></td><td class="n now">$18.60</td><td class="n">$19.25</td><td class="n tip">$18.60</td></tr>
+<tr data-q="pasadena ca "><td class="rk">12</td><td class="pl"><a href="https://laborcenter.berkeley.edu/inventory-of-us-city-and-county-minimum-wage-ordinances/" target="_blank" rel="noopener">Pasadena, CA</a><small>Rises each July 1.</small></td><td class="n now">$18.57</td><td class="n">&mdash;</td><td class="n tip">$18.57</td></tr>
+<tr data-q="los angeles county (unincorporated) ca "><td class="rk">13</td><td class="pl"><a href="https://dcba.lacounty.gov/newsroom/2026-new-minimum-wage/" target="_blank" rel="noopener">Los Angeles County (unincorporated), CA</a><small>Unincorporated areas. Rises each July 1.</small></td><td class="n now">$18.47</td><td class="n">&mdash;</td><td class="n tip">$18.47</td></tr>
+<tr data-q="san jose ca "><td class="rk">14</td><td class="pl"><a href="https://stgenssa.sccgov.org/debs/program_handbooks/charts/assets/2CalFresh/MinWageSCC.htm" target="_blank" rel="noopener">San Jose, CA</a><small>2027 rate not yet posted by the city.</small></td><td class="n now">$18.45</td><td class="n">&mdash;</td><td class="n tip">$18.45</td></tr>
+<tr data-q="los angeles ca "><td class="rk">15</td><td class="pl"><a href="https://wagesla.lacity.gov/" target="_blank" rel="noopener">Los Angeles, CA</a><small>Rises each July 1. Hotel and airport workers: $25.00.</small></td><td class="n now">$18.42</td><td class="n">&mdash;</td><td class="n tip">$18.42</td></tr>
+<tr data-q="santa rosa ca "><td class="rk">16</td><td class="pl"><a href="https://p-hrcalifornia.calchamber.com/hr-library/local-ordinances/northern-california/santa-rosa/minimum-wage-ordinance" target="_blank" rel="noopener">Santa Rosa, CA</a><small>2027 rate not yet posted by the city.</small></td><td class="n now">$18.21</td><td class="n">&mdash;</td><td class="n tip">$18.21</td></tr>
+<tr data-q="fremont ca "><td class="rk">17</td><td class="pl"><a href="https://www.fremont.gov/Home/Components/News/News/1724/1067" target="_blank" rel="noopener">Fremont, CA</a><small>Rises each July 1.</small></td><td class="n now">$18.05</td><td class="n">&mdash;</td><td class="n tip">$18.05</td></tr>
+<tr data-q="montgomery county md "><td class="rk">18</td><td class="pl"><a href="https://montgomerycountymd.gov/minimumwage" target="_blank" rel="noopener">Montgomery County, MD</a><small>51+ employees. Smaller: $15.95 to $16.50. Rises July 1.</small></td><td class="n now">$18.00</td><td class="n">&mdash;</td><td class="n tip">$4.00</td></tr>
+<tr data-q="hayward ca "><td class="rk">19</td><td class="pl"><a href="https://hayward-ca.gov/local-minimum-wage" target="_blank" rel="noopener">Hayward, CA</a><small>26+ employees. Smaller pay the state rate.</small></td><td class="n now">$17.79</td><td class="n">$18.39</td><td class="n tip">$17.79</td></tr>
+<tr data-q="san diego ca "><td class="rk">20</td><td class="pl"><a href="https://www.sandiego.gov/sites/default/files/2026-10/nr260930a.pdf" target="_blank" rel="noopener">San Diego, CA</a></td><td class="n now">$17.75</td><td class="n">$18.35</td><td class="n tip">$17.75</td></tr>
+<tr data-q="daly city ca "><td class="rk">21</td><td class="pl"><a href="https://dalycity.org/678/Minimum-Wage" target="_blank" rel="noopener">Daly City, CA</a></td><td class="n now">$17.50</td><td class="n">$18.10</td><td class="n tip">$17.50</td></tr>
+<tr data-q="oakland ca "><td class="rk">22</td><td class="pl"><a href="https://www.oaklandca.gov/Government/Departments/Workplace-Employment-Standards/Oakland-Minimum-Wage-Sick-Leave-and-Other-Labor-Laws" target="_blank" rel="noopener">Oakland, CA</a><small>2027 rate not yet announced.</small></td><td class="n now">$17.34</td><td class="n">&mdash;</td><td class="n tip">$17.34</td></tr>
+<tr data-q="chicago il "><td class="rk">23</td><td class="pl"><a href="https://news.bgov.com/payroll/chicago-raises-minimum-wage-slows-tip-credit-phaseout" target="_blank" rel="noopener">Chicago, IL</a><small>Rises each July 1.</small></td><td class="n now">$17.05</td><td class="n">&mdash;</td><td class="n tip">$12.96</td></tr>
+<tr data-q="new york city ny "><td class="rk">24</td><td class="pl"><a href="https://governor.ny.gov/new-york-state-minimum-wage-2027" target="_blank" rel="noopener">New York City, NY</a><small>State rate for NYC, Long Island and Westchester.</small></td><td class="n now">$17.00</td><td class="n">&mdash;</td><td class="n tip">$11.35</td></tr>
+<tr data-q="boulder co "><td class="rk">25</td><td class="pl"><a href="https://bouldercolorado.gov/local-minimum-wage" target="_blank" rel="noopener">Boulder, CO</a></td><td class="n now">$16.82</td><td class="n">$18.17</td><td class="n tip">$13.80</td></tr>
+<tr data-q="portland metro or "><td class="rk">26</td><td class="pl"><a href="https://www.oregon.gov/boli/workers/Pages/minimum-wage.aspx" target="_blank" rel="noopener">Portland metro, OR</a><small>State rate inside the Portland metro area.</small></td><td class="n now">$16.80</td><td class="n">&mdash;</td><td class="n tip">$16.80</td></tr>
+<tr data-q="minneapolis mn "><td class="rk">27</td><td class="pl"><a href="https://www.minneapolismn.gov/news/2025/december/minimum-wage/" target="_blank" rel="noopener">Minneapolis, MN</a></td><td class="n now">$16.37</td><td class="n">$17.02</td><td class="n tip">$16.37</td></tr>
+<tr data-q="saint paul mn "><td class="rk">27</td><td class="pl"><a href="https://stpaul.gov/news/announcing-city-saint-paul-minimum-wage-rates-2027" target="_blank" rel="noopener">Saint Paul, MN</a><small>Large employers. Micro businesses: $14.25.</small></td><td class="n now">$16.37</td><td class="n">$17.02</td><td class="n tip">$16.37</td></tr>
+<tr data-q="howard county md "><td class="rk">29</td><td class="pl"><a href="https://howardcountymd.gov/finance/minimum-wage" target="_blank" rel="noopener">Howard County, MD</a></td><td class="n now">$16.00</td><td class="n">$16.45</td><td class="n tip">&mdash;</td></tr>
+<tr data-q="tucson az "><td class="rk">30</td><td class="pl"><a href="https://www.tucsonaz.gov/Departments/Business-Services-Department/Tucson-Minimum-Wage-Act" target="_blank" rel="noopener">Tucson, AZ</a></td><td class="n now">$15.45</td><td class="n">$16.00</td><td class="n tip">$12.45</td></tr>
+<tr data-q="cook county il "><td class="rk">31</td><td class="pl"><a href="https://www.cookcountyil.gov/news/cook-county-issues-notice-minimum-wage-ordinance-5" target="_blank" rel="noopener">Cook County, IL</a><small>Suburban Cook, 4+ workers. Rises each July 1.</small></td><td class="n now">$15.40</td><td class="n">&mdash;</td><td class="n tip">$9.25</td></tr>
+<tr data-q="las cruces nm "><td class="rk">32</td><td class="pl"><a href="https://lascruces.gov/minimum-wage-notice-for-2026/" target="_blank" rel="noopener">Las Cruces, NM</a></td><td class="n now">$13.01</td><td class="n">$13.47</td><td class="n tip">$5.20</td></tr>
+<tr data-q="albuquerque nm "><td class="rk">33</td><td class="pl"><a href="https://www.cabq.gov/legal/albuquerque-minimum-wage-information" target="_blank" rel="noopener">Albuquerque, NM</a><small>Same as state until Jan. 1, 2027.</small></td><td class="n now">$12.00</td><td class="n">$13.00</td><td class="n tip">$7.20</td></tr>
+</tbody></table>
+      <p class="none" id="n-city">No match. If your city isn't listed, your state rate applies.</p>
+      <p class="foot">Places that set their own minimum above their state's. Tap a name for its source. If your city isn't here, the state rate applies.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">FightFor20.com is an independent project. Not affiliated with any candidate, party or campaign.</div>
+</footer>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var tabs = [].slice.call(document.querySelectorAll('[role="tab"]'));
+  function show(t, focus) {
+    tabs.forEach(function (b) {
+      var on = b === t;
+      b.setAttribute('aria-selected', on);
+      b.tabIndex = on ? 0 : -1;
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) t.focus();
+    if (history.replaceState) history.replaceState(null, '', '#' + t.id.slice(2));
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); show(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+  var h = location.hash.slice(1), start = document.getElementById('t-' + h);
+  show(start || document.getElementById('t-state'));
+  if (!start && history.replaceState) history.replaceState(null, '', location.pathname);
+  [['f-state', 'p-state', 'n-state'], ['f-city', 'p-city', 'n-city']].forEach(function (a) {
+    var input = document.getElementById(a[0]), rows = document.querySelectorAll('#' + a[1] + ' tbody tr'), none = document.getElementById(a[2]);
+    input.addEventListener('input', function () {
+      var q = input.value.trim().toLowerCase(), shown = 0;
+      rows.forEach(function (r) { var hit = !q || r.getAttribute('data-q').indexOf(q) > -1; r.hidden = !hit; if (hit) shown++; });
+      none.style.display = shown ? 'none' : 'block';
+    });
+  });
+})();
+</script>
+</body>
+</html>

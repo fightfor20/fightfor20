@@ -56,6 +56,8 @@ p { margin: 0; }
 .btn { display: inline-block; font-family: var(--display); font-weight: 700; font-size: 16px; padding: 13px 20px; text-decoration: none; border: 2px solid var(--signal); cursor: pointer; }
 .btn.primary { background: var(--signal); color: var(--ink); }
 .btn.ghost { color: var(--signal); background: transparent; }
+.finder { margin: 18px 0 0; font-family: var(--display); font-weight: 700; font-size: 17px; }
+.finder a { color: var(--signal); text-underline-offset: 4px; }
 section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
 .kicker { font-family: var(--mono); font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--blue); margin-bottom: 12px; }
 .stubs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
@@ -186,6 +188,7 @@ html { scroll-behavior: smooth; }
     <a class="mark" href="#"><img src="assets/logo/fightfor20-header.svg" alt="Fight for $20" width="254" height="52"></a>
     <ul>
       <li><a href="#now">News</a></li>
+      <li><a href="wage/">Your wage</a></li>
       <li><a href="#math">The math</a></li>
       <li><a href="#business">Business case</a></li>
       <li><a href="#watch">Watch</a></li>
@@ -206,6 +209,7 @@ html { scroll-behavior: smooth; }
       <a class="btn primary" href="#business">See the business case</a>
       <a class="btn ghost" href="#join">Add your name</a>
     </div>
+    <p class="finder"><a href="wage/">Find the minimum wage in your area &rarr;</a></p>
   </div>
 </header>
 
