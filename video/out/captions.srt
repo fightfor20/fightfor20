@@ -1,0 +1,197 @@
+1
+00:00:00,800 --> 00:00:03,833
+NARRATOR: Brad runs a restaurant in Canada.
+
+2
+00:00:04,033 --> 00:00:06,367
+NARRATOR: He would like to give us his money.
+
+3
+00:00:04,667 --> 00:00:06,200
+[ON SCREEN] ZIP code: P0G 1K0 — Invalid ZIP code.
+
+4
+00:00:06,333 --> 00:00:07,500
+[ON SCREEN] ZIP code: P0G 1K0 — Invalid ZIP code.
+
+5
+00:00:07,500 --> 00:00:10,000
+[TITLE] PLEASE SEE THE CHANNEL
+A true story. The quotes are real. The question is still open.
+
+6
+00:00:10,000 --> 00:00:11,333
+[ON SCREEN] NOVEMBER 25, 2026 — 9:06 PM
+
+7
+00:00:12,400 --> 00:00:22,000
+JOHN (Slack DM): hi ragib, see below from a canadian prospect. We need to add the US States and Canadian Provinces (which is pretty standard here in north america) and if they select a canadian province it needs to allow them to enter the 6 digit code used in canada which is a combination of letters and numbers? (our place in Ontario for instance is P0G 1K0)
+
+8
+00:00:12,533 --> 00:00:16,300
+NARRATOR: John asked the engineer he'd shipped the product with.
+
+9
+00:00:13,200 --> 00:00:22,000
+BRAD (forwarded email): “We are located in Canada, and the ‘Tell us about your restaurant’ onboarding screen only allows me to select a U.S. state and enter a 5-digit ZIP code… is there a way to bypass the U.S. address check or get manually onboarded for a Canadian location? I'd love to get set up and join the beta.” — Bradley, Stardust Bar, Canada
+
+10
+00:00:16,467 --> 00:00:17,733
+NARRATOR: Privately.
+
+11
+00:00:17,900 --> 00:00:19,433
+NARRATOR: One person.
+
+12
+00:00:19,600 --> 00:00:21,867
+NARRATOR: A small, quiet question.
+
+13
+00:00:23,333 --> 00:00:26,500
+RAGIB (Slack DM, 9:19 PM): Hello. Since the Marketing Application team owns the development work for the primebites app now, I've moved the conversation to #eng-primebites for the others in the team to weigh in, as per the instructions provided to me.
+
+14
+00:00:25,733 --> 00:00:29,333
+NARRATOR: The quiet question was now a public question.
+
+15
+00:00:29,533 --> 00:00:32,533
+NARRATOR: This was called broader visibility.
+
+16
+00:00:30,733 --> 00:00:32,500
+JOHN (Slack DM): I would have preferred not to have 12 people be bothered by a small albeit important piece of feedback from a customer. Next time please ask first.
+
+17
+00:00:33,033 --> 00:00:38,033
+RAGIB (#eng-primebites): We don't support any restaurant location outside of US in the app yet… Hence, this is a new feature request.
+
+18
+00:00:34,433 --> 00:00:38,033
+RAGIB (#eng-primebites): We have the app available to be downloaded and accessed in the Canadian App/play stores… But as for the location of the restaurants supported, we are still US only.
+
+19
+00:00:35,833 --> 00:00:38,033
+RAGIB (#eng-primebites): Every restaurant in the app gets registered to be in the US, and that's also why the states dropdown only covers the US states.
+
+20
+00:00:37,500 --> 00:00:39,700
+NARRATOR: This was a good answer.
+
+21
+00:00:37,700 --> 00:00:41,900
+[NOTEPAD] ☑ What exists today / ☐ What it would take to change it
+
+22
+00:00:39,867 --> 00:00:42,933
+NARRATOR: It was just not an answer to the question.
+
+23
+00:00:42,033 --> 00:00:43,700
+JOHN (#eng-primebites): Thx Ragib. We can let this go since it's not a quick fix… please disregard this. It was meant to be a small request — not necessary to involve 12 people. Wishing everyone a happy thanksgiving 🦃🙏
+
+24
+00:00:43,100 --> 00:00:45,933
+NARRATOR: The question was: what would it take?
+
+25
+00:00:43,700 --> 00:00:45,833
+[ON SCREEN] He let it go. The customer did not go anywhere. Brad was still at the signup screen.
+
+26
+00:00:47,867 --> 00:00:50,933
+NARRATOR: Steve is a senior software engineer.
+
+27
+00:00:49,400 --> 00:00:50,200
+[ON SCREEN] DECEMBER 2, 2026 — 9:26 PM
+
+28
+00:00:50,200 --> 00:00:57,833
+JOHN (email to Steve): Steve, Asking for your 2nd opinion here before I tell the customer 'no'… is adding the Canadian provinces and 6 digit alphanumeric zip actually an 'epic' or something that requires serious engineering? I honestly believed when we opened Canada it was understood that this implied Canadians could use the app. It would never have occurred to me that we would let them download it but not use it… Would appreciate your quick thoughts on the LOE required to add this info. John
+
+29
+00:00:51,100 --> 00:00:54,667
+NARRATOR: John asked him for an engineering opinion.
+
+30
+00:00:54,867 --> 00:00:57,667
+NARRATOR: This is Steve's reply, in full.
+
+31
+00:01:00,833 --> 00:01:10,167
+STEVE (email reply): Please send these requests to the eng-primebites channel in slack so the team can weigh in on LOE and priority.
+
+32
+00:01:04,167 --> 00:01:07,200
+NARRATOR: John had already sent it to the channel.
+
+33
+00:01:04,367 --> 00:01:10,167
+[RECEIPT] SECOND OPINION: NOT PROVIDED / LOE: NOT PROVIDED / EPIC OR SMALL: NOT PROVIDED / DIRECTION TO THE CHANNEL: PROVIDED
+
+34
+00:01:07,400 --> 00:01:10,133
+NARRATOR: The channel is where it started.
+
+35
+00:01:11,700 --> 00:01:14,167
+JOHN (reply): I will send it again then.
+
+36
+00:01:14,167 --> 00:01:16,100
+[ON SCREEN] DECEMBER 3, 2026 — 2:35 PM
+
+37
+00:01:16,100 --> 00:01:19,667
+JOHN (#eng-primebites): Resending this here as requested. Can someone please let me know if this is low/m/high LOE and whether it can be done quickly or not? … Please advise either way.
+
+38
+00:01:17,633 --> 00:01:19,667
+JAMES (#eng-primebites, 2:41 PM): Hey John, thanks for posting this here. I don't think we provided an LOE for you on this, but didn't Ragib otherwise answer some of your questions about this last week?
+
+39
+00:01:20,833 --> 00:01:26,167
+[ON SCREEN] Ragib was instructed to send it to the channel.
+
+40
+00:01:22,100 --> 00:01:26,167
+[ON SCREEN] Steve sent it to the channel.
+
+41
+00:01:23,367 --> 00:01:26,167
+[ON SCREEN] James sent it back to Ragib.
+
+42
+00:01:26,767 --> 00:01:45,400
+JOHN: I'm a member of this team. I asked a simple question three times and couldn't get an answer.
+
+43
+00:01:30,167 --> 00:01:45,400
+JOHN: I'm a customer. My restaurants have paid for this company's product since 2016. If a vendor answered us this way, we'd notice.
+
+44
+00:01:34,100 --> 00:01:45,400
+JOHN: And I'm an investor. I put money into this company in 2018, before I ever worked here. So when three people are asked, and each one points somewhere else, and nobody owns the answer — I don't just see a slow reply. I wonder how a customer with nobody on the inside gets treated.
+
+45
+00:01:40,567 --> 00:01:45,400
+JOHN: The answer could have been no. No is an answer. I can take a no to a customer. What I can't take to a customer is a circle.
+
+46
+00:01:47,133 --> 00:01:49,133
+[ON SCREEN] ZIP code: P0G 1K0 — Please see the channel.
+
+47
+00:01:49,133 --> 00:01:53,400
+[ON SCREEN] TIMES ASKED 3 / DAYS WAITING 9 / PEOPLE ASKED 3 / LOE ANSWERS 0
+
+48
+00:01:49,800 --> 00:01:53,367
+NARRATOR: All he needed was low, medium, or high.
+
+49
+00:01:53,400 --> 00:01:54,900
+[END CARD] PLEASE SEE THE CHANNEL
+Brad is still waiting.

@@ -1,0 +1,129 @@
+{
+  "s0": {
+    "text": "Brad runs a restaurant in Canada. He would like to give us his money.",
+    "duration": 5.351,
+    "chunks": [
+      {
+        "text": "Brad runs a restaurant in Canada.",
+        "start": 0.0,
+        "end": 2.837
+      },
+      {
+        "text": "He would like to give us his money.",
+        "start": 3.217,
+        "end": 5.351
+      }
+    ]
+  },
+  "s1": {
+    "text": "John asked the engineer he'd shipped the product with. Privately. One person. A small, quiet question.",
+    "duration": 9.119,
+    "chunks": [
+      {
+        "text": "John asked the engineer he'd shipped the product with.",
+        "start": 0.0,
+        "end": 3.563
+      },
+      {
+        "text": "Privately.",
+        "start": 3.943,
+        "end": 4.988
+      },
+      {
+        "text": "One person.",
+        "start": 5.368,
+        "end": 6.691
+      },
+      {
+        "text": "A small, quiet question.",
+        "start": 7.071,
+        "end": 9.119
+      }
+    ]
+  },
+  "s2": {
+    "text": "The quiet question was now a public question. This was called broader visibility.",
+    "duration": 6.609,
+    "chunks": [
+      {
+        "text": "The quiet question was now a public question.",
+        "start": 0.0,
+        "end": 3.413
+      },
+      {
+        "text": "This was called broader visibility.",
+        "start": 3.793,
+        "end": 6.609
+      }
+    ]
+  },
+  "s3": {
+    "text": "This was a good answer. It was just not an answer to the question. The question was: what would it take?",
+    "duration": 8.227,
+    "chunks": [
+      {
+        "text": "This was a good answer.",
+        "start": 0.0,
+        "end": 1.984
+      },
+      {
+        "text": "It was just not an answer to the question.",
+        "start": 2.364,
+        "end": 5.223
+      },
+      {
+        "text": "The question was: what would it take?",
+        "start": 5.603,
+        "end": 8.227
+      }
+    ]
+  },
+  "s4": {
+    "text": "Steve is a senior software engineer. John asked him for an engineering opinion. This is Steve's reply, in full.",
+    "duration": 9.613,
+    "chunks": [
+      {
+        "text": "Steve is a senior software engineer.",
+        "start": 0.0,
+        "end": 2.859
+      },
+      {
+        "text": "John asked him for an engineering opinion.",
+        "start": 3.239,
+        "end": 6.609
+      },
+      {
+        "text": "This is Steve's reply, in full.",
+        "start": 6.989,
+        "end": 9.613
+      }
+    ]
+  },
+  "s5": {
+    "text": "John had already sent it to the channel. The channel is where it started.",
+    "duration": 5.756,
+    "chunks": [
+      {
+        "text": "John had already sent it to the channel.",
+        "start": 0.0,
+        "end": 2.837
+      },
+      {
+        "text": "The channel is where it started.",
+        "start": 3.217,
+        "end": 5.756
+      }
+    ]
+  },
+  "s9": {
+    "text": "All he needed was low, medium, or high.",
+    "duration": 3.371,
+    "chunks": [
+      {
+        "text": "All he needed was low, medium, or high.",
+        "start": 0.0,
+        "end": 3.371
+      }
+    ]
+  }
+}
