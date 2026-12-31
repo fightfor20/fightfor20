@@ -61,18 +61,6 @@ p { margin: 0; }
 #where .finder a { color: var(--blue); }
 section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
 .kicker { font-family: var(--mono); font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--blue); margin-bottom: 12px; }
-.stubs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
-.stub { background: var(--card); border: 1px solid var(--rule); border-top: 6px solid var(--muted); padding: 22px; font-family: var(--mono); font-size: 15px; font-variant-numeric: tabular-nums; }
-.stub.twenty { border-top-color: var(--signal); box-shadow: 0 10px 30px rgba(17,20,24,.10); }
-.stub .head { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dashed var(--rule); padding-bottom: 10px; margin-bottom: 10px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
-.row { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; }
-.row.total { border-top: 2px solid var(--ink); margin-top: 8px; padding-top: 10px; font-weight: 600; font-size: 20px; }
-.stub-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
-.stubs.three { grid-template-columns: repeat(3, 1fr); }
-.burden { margin-top: 40px; display: flex; flex-direction: column; gap: 8px; }
-.burden-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 40px; margin-top: 12px; }
-.burden-cols ul { margin: 10px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 17px; }
-.burden-cols h3 { padding-top: 14px; border-top: 3px solid var(--ink); }
 .policy-list { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
 .policy { background: var(--card); border: 1px solid var(--rule); border-top: 6px solid var(--blue); padding: 22px; display: flex; flex-direction: column; gap: 14px; }
 .policy .status { font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
@@ -80,9 +68,6 @@ section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
 .policy dt { font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--blue); }
 .policy dd { margin: 2px 0 0; font-size: 16px; }
 .policy-note { font-size: 14px; color: var(--muted); margin-top: 16px; }
-.tips { margin-top: 28px; background: var(--ink); color: var(--paper); padding: 24px; border-left: 8px solid var(--signal); display: flex; flex-direction: column; gap: 8px; }
-.tips h3 { color: var(--signal); }
-.tips p { max-width: 65ch; }
 .objection { margin-top: 24px; background: var(--card); border: 1px solid var(--rule); border-left: 8px solid var(--muted); padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; max-width: 75ch; }
 .objection .label { font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
 .intl { margin-top: 40px; display: flex; flex-direction: column; gap: 10px; max-width: 65ch; }
@@ -90,10 +75,6 @@ section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
 .agetable th, .agetable td { text-align: left; padding: 7px 16px 7px 0; border-bottom: 1px solid var(--rule); }
 .agetable th { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 400; border-bottom: 2px solid var(--ink); }
 .agetable td:last-child, .agetable th:last-child { text-align: right; padding-right: 0; }
-.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 32px; }
-.fact { background: var(--card); border: 1px solid var(--rule); padding: 22px; display: flex; flex-direction: column; gap: 8px; }
-.fact .n { font-family: var(--display); font-weight: 900; font-size: 44px; line-height: 1; }
-.fact p { font-size: 16px; color: var(--muted); }
 .case { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 40px; margin-top: 32px; }
 .point { display: flex; flex-direction: column; gap: 8px; padding-top: 16px; border-top: 3px solid var(--ink); }
 .point p { font-size: 17px; }
@@ -120,7 +101,7 @@ section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
 .ev .thumb img.logo { object-fit: contain; background: #fff; }
 .ev .thumb span { display: none; height: 100%; align-items: center; justify-content: center; text-align: center; padding: 8px; font-family: var(--mono); font-size: 12px; color: var(--ink); }
 .ev .thumb.noimg span { display: flex; }
-.timeline:not(.all) .ev:nth-child(n+6) { display: none; }
+.timeline:not(.all) .ev:nth-child(n+9) { display: none; }
 .more { margin-top: 20px; font-family: var(--mono); font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; background: none; border: 2px solid var(--ink); color: var(--ink); padding: 10px 16px; cursor: pointer; }
 .watch { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
 .talk { background: var(--card); border: 1px solid var(--rule); display: flex; flex-direction: column; text-decoration: none; color: var(--ink); }
@@ -142,7 +123,7 @@ input, select { width: 100%; padding: 12px; font: inherit; font-size: 17px; bord
 .sources ol { padding-left: 22px; margin: 20px 0 0; font-size: 15px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; }
 footer { padding: 32px 0 48px; font-size: 14px; color: var(--muted); }
 @media (max-width: 760px) {
-  .hero .wrap, .stubs, .stubs.three, .facts, .case, .watch, .join .wrap, .burden-cols, .policy-list { grid-template-columns: 1fr; }
+  .hero .wrap, .case, .watch, .join .wrap, .policy-list { grid-template-columns: 1fr; }
   .ledger-row { grid-template-columns: 1fr; }
   .ledger-row > div:first-child { border-right: 0; }
   .ev { grid-template-columns: 1fr 96px; gap: 4px 14px; }
@@ -191,7 +172,6 @@ html { scroll-behavior: smooth; }
     <ul>
       <li><a href="#now">News</a></li>
       <li><a href="wage/">Your wage</a></li>
-      <li><a href="#math">The math</a></li>
       <li><a href="#business">Business case</a></li>
       <li><a href="#watch">Watch</a></li>
       <li><a href="#tradeoffs">Tradeoffs</a></li>
@@ -262,69 +242,6 @@ html { scroll-behavior: smooth; }
       <div class="ev"><time datetime="2025-04">April 2025</time><p>The Raise the Wage Act of 2025 is introduced in Congress, proposing a $17 federal minimum by 2030. <a class="src" href="https://democrats-edworkforce.house.gov/media/press-releases/04/08/2025/labor-leaders-introduce-bill-to-raise-minimum-wage" target="_blank" rel="noopener">House Education &amp; Workforce Democrats &rarr;</a></p><a class="thumb" href="https://democrats-edworkforce.house.gov/media/press-releases/04/08/2025/labor-leaders-introduce-bill-to-raise-minimum-wage" target="_blank" rel="noopener" aria-label="Read at House Education &amp; Workforce Democrats"><img src="https://democrats-edworkforce.house.gov/themes/edlabor/images/sharelogo.jpg" class="logo" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span>House Education &amp; Workforce Democrats</span></a></div>
     </div>
     <button type="button" class="more" id="tl-more" hidden aria-expanded="false">See more</button>
-  </div>
-</section>
-
-<section id="math">
-  <div class="wrap">
-    <p class="kicker">The math</p>
-    <h2>One job at $20, or three at $7.25</h2>
-    <p class="prose" style="margin-top:16px">A full-time year at $20 pays $41,600. Here is what the same pay takes at lower wages.</p>
-    <div class="stubs three">
-      <div class="stub" aria-label="Earning $41,600 at $7.25 an hour">
-        <div class="head"><span>Federal minimum</span><span>Since 2009</span></div>
-        <div class="row"><span>Hourly rate</span><span>$7.25</span></div>
-        <div class="row"><span>Hours a week</span><span>110</span></div>
-        <div class="row total"><span>Jobs it takes</span><span>Nearly 3</span></div>
-      </div>
-      <div class="stub" aria-label="Earning $41,600 at $10 an hour">
-        <div class="head"><span>$10 an hour</span><span>Still short</span></div>
-        <div class="row"><span>Hourly rate</span><span>$10.00</span></div>
-        <div class="row"><span>Hours a week</span><span>80</span></div>
-        <div class="row total"><span>Jobs it takes</span><span>2</span></div>
-      </div>
-      <div class="stub twenty" aria-label="Earning $41,600 at $20 an hour">
-        <div class="head"><span>Fight for $20</span><span>Proposed</span></div>
-        <div class="row"><span>Hourly rate</span><span>$20.00</span></div>
-        <div class="row"><span>Hours a week</span><span>40</span></div>
-        <div class="row total"><span>Jobs it takes</span><span>1</span></div>
-      </div>
-    </div>
-    <p class="stub-note">$41,600 a year before taxes. Base pay, paid by the employer.</p>
-
-    <div class="burden">
-      <h3>Two jobs means two bosses</h3>
-      <p class="prose">About 9 million Americans work more than one job. The hours are only part of the cost.</p>
-      <div class="burden-cols">
-        <div>
-          <h3>For the worker</h3>
-          <ul>
-            <li>Two schedules that don't fit. Move one shift and the other job is at risk.</li>
-            <li>Overtime counts job by job. Sixty hours at two employers can pay no overtime.</li>
-            <li>Two sets of rules, cultures and expectations, and either can change without notice.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>For the employer</h3>
-          <ul>
-            <li>You share your people. When schedules collide, someone calls out.</li>
-            <li>Unstable schedules drive people out. Research on retail and food service workers ties them to who quits.</li>
-            <li>One job means full availability, extra shifts and people who stay long enough to get good.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="tips">
-      <h3>Tips go on top</h3>
-      <p>$20 is the wage. Tips are the customer's choice, on top of it. A tip should thank someone for good service, not cover their rent. We don't want tips banned, and we don't want them counted toward the wage.</p>
-    </div>
-
-    <div class="facts">
-      <div class="fact"><span class="n">17 yrs</span><p>Since Congress last raised the federal minimum wage. The longest stretch without a raise since the minimum wage began.</p></div>
-      <div class="fact"><span class="n">20</span><p>States that still default to the $7.25 federal floor.</p></div>
-      <div class="fact"><span class="n">87%</span><p>Share of workers earning $17 or less who are over age 20. These are adults, many supporting families.</p></div>
-    </div>
   </div>
 </section>
 
@@ -611,9 +528,6 @@ html { scroll-behavior: smooth; }
       <li>UC Berkeley Institute for Research on Labor and Employment, California fast-food wage study, September 2024; UC Santa Cruz study as reported July 2026.</li>
       <li>GovDocs, City and County Minimum Wage Updates, July 1, 2026; city of West Hollywood minimum wage, 2026.</li>
       <li>Michael Reich, UC Berkeley, on minimum wage employment effects.</li>
-      <li>U.S. Bureau of Labor Statistics, Current Population Survey, multiple jobholders, October 2026.</li>
-      <li>Joshua Choper, Daniel Schneider and Kristen Harknett, "Uncertain Time: Precarious Schedules and Job Turnover in the U.S. Service Sector," ILR Review, 2021 (Harvard Shift Project).</li>
-      <li>U.S. Department of Labor, Wage and Hour Division, overtime and joint employment under the Fair Labor Standards Act.</li>
       <li>Internal Revenue Service, fact sheet FS-2025-03 and Tax Tip 2026-06, January 26, 2026.</li>
       <li>Fair Work Ombudsman, "Minimum wage increase starts today," July 1, 2026; Fast Food Industry Award 2020, clause 15.2.</li>
       <li>Fair Work Commission, junior rates decision, March 31, 2026, and phase-in schedule, [2026] FWCFB 222, August 26, 2026.</li>
@@ -640,7 +554,7 @@ html { scroll-behavior: smooth; }
 })();
 (function () {
   var tl = document.querySelector('#now .timeline'), btn = document.getElementById('tl-more');
-  if (!tl || !btn || tl.querySelectorAll('.ev').length <= 5) return;
+  if (!tl || !btn || tl.querySelectorAll('.ev').length <= 8) return;
   btn.hidden = false;
   btn.addEventListener('click', function () {
     var open = tl.classList.toggle('all');
